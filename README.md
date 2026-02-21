@@ -106,8 +106,8 @@ AI-Code-Reviewer/
 ### 1. Clone the repository
 
 ```
-git clone <your-repo-url>
-cd AI-Code-Reviewer
+git clone https://github.com/Anis-h-coder/AI-Code-Reviewer-Refactor-Assistant
+cd AI-Code-Reviewer-Refactor-Assistant
 ```
 
 ### 2. Install dependencies
@@ -148,3 +148,4 @@ Refactored code is automatically re-analyzed to compare improvement.
 ## 📜 License
 
 MIT License
+
