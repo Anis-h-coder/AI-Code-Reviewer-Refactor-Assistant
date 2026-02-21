@@ -1,0 +1,113 @@
+/* ================= GLOBAL ================= */
+html, body, .stApp {
+    font-family: 'Inter', sans-serif !important;
+    background: #f7f9fc !important;
+}
+
+/* ================= MAIN CONTAINER ================= */
+.block-container {
+    padding-top: 4rem !important;   /* increase this */
+    padding-left: 2.5rem !important;
+    padding-right: 2.5rem !important;
+    max-width: 100% !important;
+}
+
+/* ================= TITLE ================= */
+h1 {
+    font-size: 46px !important;
+    line-height: 1.2 !important;
+    margin-top: 0px !important;
+    color: #4F46E5 !important;  
+}
+
+/* ================= SIDEBAR ================= */
+section[data-testid="stSidebar"] {
+    background: #ffffff !important;
+    border-right: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+/* Reduce sidebar internal padding */
+section[data-testid="stSidebar"] > div {
+    padding-top: 1rem !important;
+}
+
+/* Sidebar headings tighter spacing */
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    margin-top: 0.5rem !important;
+    margin-bottom: 0.5rem !important;
+    font-weight: 700 !important;
+    color: #1E3A8A !important;
+}
+
+/* Reduce divider spacing */
+section[data-testid="stSidebar"] hr {
+    margin: 0.8rem 0 !important;
+}
+
+/* Sidebar metrics tighter */
+section[data-testid="stSidebar"] div[data-testid="stMetric"] {
+    background: #f9fbff !important;
+    border-radius: 14px !important;
+    padding: 12px !important;
+    margin-bottom: 10px !important;
+    border: 1px solid rgba(0,0,0,0.05) !important;
+}
+
+/* Sidebar button */
+section[data-testid="stSidebar"] .stButton > button {
+    width: 100%;
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+}
+
+/* ================= RADIO ================= */
+div[role="radiogroup"] {
+    background: white;
+    padding: 12px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(0,0,0,0.05);
+    margin-bottom: 18px;   /* reduced */
+}
+
+/* ================= FILE UPLOADER ================= */
+[data-testid="stFileUploader"] {
+    background: white !important;
+    border-radius: 18px !important;
+    padding: 24px !important;   /* reduced from 30px */
+    border: 1px solid rgba(0,0,0,0.06) !important;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+}
+
+/* ================= BUTTON ================= */
+div.stButton > button {
+    background: linear-gradient(90deg, #2563EB, #4F46E5) !important;
+    color: white !important;
+    border-radius: 14px !important;
+    padding: 10px 24px !important;  /* slightly tighter */
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    box-shadow: 0 6px 18px rgba(37,99,235,0.25);
+    transition: all 0.3s ease;
+}
+
+div.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(37,99,235,0.35);
+}
+
+/* ================= TABS ================= */
+button[role="tab"] {
+    font-weight: 600 !important;
+    border-radius: 10px !important;
+}
+
+/* ================= CODE BLOCK ================= */
+pre {
+    border-radius: 14px !important;
+    background: #111827 !important;
+    color: #F1F5F9 !important;
+    padding: 18px !important;
+}
